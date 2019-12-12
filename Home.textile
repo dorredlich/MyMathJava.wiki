@@ -1,0 +1,8 @@
+Welcome to the MyMathJava wiki!
+Ex1 of myMathJava repository is a project that contains a funtion of Monom, Polynoms and ComplexFunctions.
+the project calculate lot of operation like adding and multiply. 
+The project can write to a file and also can read from the file a functions and drawing this function to a graphical window.
+
+I use to develop my project by a Inteillj.
+* I use Junit libry (version 5.1.0) to run my tests.
+
